@@ -1,0 +1,11 @@
+{
+  // KlinicMax — static site served by the `klinicmax` Worker
+  "name": "klinicmax",
+  "compatibility_date": "2026-12-12",
+  "assets": {
+    "directory": ".",
+    // index.html is served for "/" automatically
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "single-page-application"
+  }
+}
