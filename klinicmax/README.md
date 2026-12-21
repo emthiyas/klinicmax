@@ -31,8 +31,9 @@ This replaces the assets on the existing `klinicmax` Worker. The custom domains
 
 1. **Contact email** — currently `hello@klinicmax.com` in `index.html` (contact section + footer) and in `script.js` (the form's `mailto:` target). Change all three if you use a different address.
 2. **Instagram** — currently `https://www.instagram.com/klinicmax/`. Update if different.
-3. **Minimum ad budget** — the FAQ deliberately omits a number. Add your real minimum if you want to publish one.
-4. **Proof / case studies** — the Results section describes *what* you measure but quotes no numbers. Add real client results when you have them; do not invent figures.
+3. **LinkedIn** — company page is `https://www.linkedin.com/company/145594487/`, linked from the bar at the bottom of the footer. Update if different.
+4. **Minimum ad budget** — the FAQ deliberately omits a number. Add your real minimum if you want to publish one.
+5. **Proof / case studies** — the Results section describes *what* you measure but quotes no numbers. Add real client results when you have them; do not invent figures.
 
 ## Rolling back
 
